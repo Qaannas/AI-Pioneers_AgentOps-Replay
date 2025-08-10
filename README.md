@@ -102,8 +102,11 @@ User (WhatsApp) → Twilio API → ngrok Tunnel → FastAPI Server → Google Ge
    # Twilio Configuration
    TWILIO_ACCOUNT_SID=your_twilio_account_sid
    TWILIO_AUTH_TOKEN=your_twilio_auth_token
-   TWILIO_PHONE_NUMBER=your_twilio_whatsapp_number
+   TWILIO_WHATSAPP_NUMBER=your_twilio_whatsapp_number
+   VERIFY_TOKEN=your_verify_token
    ```
+
+   **⚠️ Security Note**: Never commit your `.env` file with real credentials to the repository. The `.env` file is included in `.gitignore` to prevent accidental commits.
 
 3. **Set up ngrok tunnel**
    ```bash

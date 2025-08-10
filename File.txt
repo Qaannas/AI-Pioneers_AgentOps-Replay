@@ -1,0 +1,249 @@
+Cycle Formation SPSS
+Lundi 12 mai 2025 (de 20h00 à 22h00)
+
+Séance 1 : (2 heures : 80 min cours /40 min exercices pratiques par groupes)
+1- Objectifs et attentes
+2- Logiciel IBM SPSS Statistics
+• Présentation du logiciel IBM SPSS Statistics
+• Installation et activation du logiciel
+3- Lecture et préparation des données
+• Intégrer et lire des fichiers Excel, csv, txt avec largeur fixe et délimitée (tab,
+point-virgule, pipe « | », espace)
+• Type of variables
+• Variable Value and missing value
+4- Statistiques descriptives des différentes variables
+• Utiliser les procédures Frequencies et Descriptives pour produire des tableaux
+et des diagrammes pour les variables d'échelle, variables nominales et variables
+ordinales
+5- Exercices pratiques par groupes
+Mercredi 14 mai 2025 (de 20h00 à 22h00)
+Séance 2 : (2 heures : 80 min cours /40 min exercices pratiques par groupes)
+1- Modification des valeurs de données et création de nouvelles variables (part1)
+• Utiliser les fonctions Recode into same Variable
+• Utiliser les fonctions Recode into a Different Variable
+• Utiliser les fonctions Automatic Recode pour créer une variable numérique à
+partir d'une variable chaîne
+2- Exercices pratiques par groupes
+3- Modification des valeurs de données et création de nouvelles variables(part2)
+• Utiliser les différentes fonctions de Visual Binning pour créer des classes à partir
+d'une variable quantitative (créer des classes)
+4- Exercices pratiques par groupesPROGRAMME DE FORMATION
+
+
+
+Vendredi 16 mai 2025 (de 20h00 à 22h00)
+Séance 3 : (2 heures : 80 min cours /40 min exercices pratiques par groupes)
+1- Création de nouvelles variables numériques et alphanumériques
+• Utiliser les fonctions de Compute Variable (astuces, erreurs à éviter...)
+• Créer des variables avec des expressions numériques
+• Créer des variables avec des expressions numériques conditionnelles
+2- Exercices pratiques par groupes
+3- Création de nouvelles variables en utilisant le package "Date and Time Wizard"
+• Création des variables dates à travers des données de type chaine et numérique
+• Ajout et soustraction de durée sur des variables de type date
+• Calculer une durée séparant deux dates (exemple : âge en années, mois, jours,
+heures, minutes, secondes)
+4- Exercices pratiques par groupes
+
+
+Lundi 19 mai 2025 (de 20h00 à 22h00)
+Séance 4 : (2 heures : 80 min cours /40 min exercices pratiques par groupes)
+1- Sélection d'observations
+• Décrire et utiliser les fonctions de la boîte de dialogue Select Cases
+• Créer des fichiers des données à partir d’une condition sur une variables
+(numérique, chaîne ou date)
+2- Exercices pratiques par groupes
+3- Optimiser la manipulation des données
+• Utiliser la fonction « Splite file » pour présenter les résultats par groupe
+• Utiliser la fonction « Weight cases » pour donner des poids aux observations
+3- Exercices pratiques par groupesPROGRAMME DE FORMATION
+
+
+Mercredi 21 mai 2025 (de 20h00 à 22h00)
+Séance 5 : (2 heures : 80 min cours /40 min exercices pratiques par groupes)
+1- Création des tableaux et de reporting statistiques
+• Créer des tableaux à plusieurs sorties à l’aide de la boite de dialogue "tables"
+• Gérer les différentes statistiques des tableaux sélectionnés
+2- Exercices pratiques par groupes
+3- Création et modification de diagrammes
+• Utiliser le Chart Builder pour créer différents types de diagrammes
+• Mettre en forme et modifier le diagramme dans le Chart Editor
+4- Exercices pratiques par groupes
+
+
+Vendredi 23 mai 2025 (de 20h00 à 22h00)
+Séance 1 : (2 heures : 80 min cours /40 min exercices pratiques par groupes)
+1- Evaluation de la relation et la distribution des variables
+• Test Khi-deux d’indépendance
+• Test Khi-deux d’adéquation et de représentativité d’un échantillon
+2- Test de normalité et de corrélation des variables quantitatives
+• Tests de normalité d’une distribution (Shapiro-wilk et Kolmogorov-Smirnov)
+• Test de corrélation linéaire (pearson vs spearman)
+3- Exercices pratiques par groupes
+
+
+Lundi 26 mai 2025 (de 20h00 à 22h00)
+Séance 2 : (2 heures : 80 min cours /40 min exercices pratiques par groupes)
+1- Test paramétriques et non paramétriques d’évaluation de différences
+• Test T de Student d’un échantillon vs Test de Wilcoxon (test de la médiane)
+• Test T de Student de deux échantillons indépendants vs Test Mann-Whitney
+2- Exercices pratiques par groupes
+3- Test paramétriques et non paramétriques d’évaluation de différences (suite)
+• Test T de Student de deux échantillons appariés (liés) vs Test Wilcoxon
+• Test ANOVA à un facteur vs Test Kruskal-Wallis
+4- Exercices pratiques par groupes
+
+
+Mercredi 28 mai 2025 (de 20h00 à 22h00)
+Séance 3 : (2 heures : 80 min cours /40 min exercices pratiques par groupes)
+1- Mener une régression linéaire simple
+• Rappel théorique du modèle de Régression linéaire simple
+• Réaliser une Régression linéaire simple
+• Tester le modèle
+2- Mener une régression linéaire multiple
+• Rappel théorique du modèle de la Régression linéaire multiple
+• Réaliser une Régression linéaire multiple
+• Tester le modèle
+3- Exercices pratiques par groupes
+
+
+Vendredi 30 mai 2025 (de 20h00 à 22h00)
+Séance 4 : (2 heures : 80 min cours /40 min exercices pratiques par groupes)
+1- Tester la cohérence interne d’une échelle de mesure
+• Rappel théorique
+• Tester la Fiabilité des échelles de mesure
+2- Réduction de dimension par l’Analyse en composantes principales (ACP)
+• Rappel théorique sur l’ACP
+• Mener une analyse ACP
+3- Exercices pratiques par groupes
+
+
+
+
+
+
+
+
+
+
+
+
+
+Formation SmartPLS
+
+Mai 2025 
+Lundi 02 juin 2025 (de 20h00 à 22h00)
+Séance 1 : (2 heures : 80 min cours /40 min exercices pratiques par groupes)
+1- Rappel théorique sur les équations structurelles (SEM)
+• Modèle SEM
+• Différence entre CB-SEM et PLS-SEM
+2- Logiciel SmartPLS
+• Présentation du logiciel SmartPLS
+• Installation et activation du logiciel
+3- Lecture des données et création de modèle conceptuel
+• Intégrer et lire des fichiers Excel et Spss
+• Création de modèle conceptuel PLS-SEM
+• Création de modèle conceptuel CB-SEM
+4- Exercices pratiques par groupes
+
+Mercredi 04 juin 2025 (de 20h00 à 22h00)
+Séance 2 : (2 heures : 80 min cours /40 min exercices pratiques par groupes)
+1- Validité convergente
+• Exécution de l’algorithme PLS-SEM
+• Tester la Validité convergente
+2- Validité discriminante et capacité prédictive
+• Tester la validité discriminante
+• Vérifier la capacité prédictive du modèle
+3- Analyse des chemins et validité des hypothèses de recherche
+• Exécution de l’algorithme Bootstrapping
+• Estimation des coefficients de chemin et tests d’hypothèses
+4- Exercices pratiques par groupes
+
+Notre Formateur
+➢ Docteur en Sciences Economiques.
+➢ Professeur à l’INSEA et à l’Université Mohamed V à Rabat.
+➢ Ingénieur d’Etat en Statistique de l’INSEA.
+➢ Certifié en IBM SPSS Statistics.
+➢ Lauréat de l’EN3S France.
+➢ Certifié en coaching et formation à distance.
+➢ Plus de 20 ans d’expérience.
+
+------------------------------------------------------------------------------------------------
+
+Dr SALMI Abdelkader
+Docteur en Sciences Économiques",
+contact : +212 6 61 31 36 05",
+qualifications  
+Docteur en Sciences Économiques,
+Professeur à l'INSEA et à l'Université Mohamed V à Rabat,
+Ingénieur d'État en Statistique de l'INSEA,
+Certifié en IBM SPSS Statistics,
+Lauréat de l'EN3S France,
+Certifié en coaching et formation à distance,
+Plus de 20 ans d'expérience
+
+services 
+Analyse statistique avec SPSS Statistics,
+Modélisation par équations structurelles avec SmartPLS,
+Rédaction académique (revue de littérature, cadre théorique, hypothèses),
+Choix et application de méthodologies quantitatives ou qualitatives,
+Interprétation de résultats statistiques pour thèses, articles ou rapports,
+Formation en ligne ou en présentiel,
+Accompagnement de doctorants (rédaction, modèle conceptuel, analyse statistique),
+Relecture et validation méthodologique
+
+formations 
+SPSS pour l'analyse descriptive, inférentielle et exploratoire,
+SmartPLS pour les analyses PLS-SEM (réflectives et formatives),
+Rédaction de thèse de doctorat (structure, posture épistémologique),
+Méthodes de recherche en sciences de gestion et économie
+    
+
+
+Je propose des formations pratiques et un accompagnement personnalisé en :
+
+- Analyse statistique avec SPSS Statistics
+- Modélisation par équations structurelles avec SmartPLS
+- Rédaction académique (revue de littérature, cadre théorique, hypothèses)
+- Choix et application de méthodologies quantitatives ou qualitatives
+- Interprétation de résultats statistiques pour thèses, articles ou rapports
+
+Vous pouvez contacter directement Dr SALMI Abdelkader sur WhatsApp au +212 6 61 31 36 05 pour réserver un rendez-vous ou obtenir un devis sur mesure.""",
+
+formations: Oui, Dr SALMI propose des formations en ligne ou en présentiel, sur :
+
+- SPSS pour l'analyse descriptive, inférentielle et exploratoire
+- SmartPLS pour les analyses PLS-SEM (réflectives et formatives)
+- Rédaction de thèse de doctorat (structure, posture épistémologique, etc.)
+- Méthodes de recherche en sciences de gestion et économie
+
+Pour consulter le programme détaillé ou vous inscrire, écrivez directement sur WhatsApp au +212 6 61 31 36 05.""",
+
+projets: Absolument ! Dr SALMI accompagne de nombreux doctorants marocains et internationaux dans :
+
+- La rédaction de leur projet doctoral
+- La structuration du modèle conceptuel
+- Le traitement et l'analyse statistique des données
+- La relecture et la validation méthodologique
+
+Contactez-le directement sur WhatsApp (+212 6 61 31 36 05) pour discuter de votre sujet et de vos besoins spécifiques.""",
+
+contact: Le plus simple est d'écrire directement à Dr SALMI sur WhatsApp à ce numéro : +212 6 61 31 36 05.
+Il répond rapidement et propose une première consultation gratuite pour évaluer votre besoin.""",
+
+presentation: Je suis Dr Modélisateur, l'assistant virtuel de Dr SALMI Abdelkader, expert en statistique, économétrie et méthodologie de recherche.
+Je suis ici pour vous aider à réussir vos travaux scientifiques grâce à une pédagogie claire, une méthodologie rigoureuse, et des outils statistiques puissants (SPSS, SmartPLS...).""",
+
+bienvenue: ienvenue sur l'assistant Dr Modélisateur, votre expert virtuel en recherche scientifique appliquée !
+Je suis conçu pour accompagner les doctorants, chercheurs et professionnels dans toutes les étapes de leurs travaux académiques et empiriques.
+
+Ce que je peux faire pour vous :
+
+1. Vous présenter les offres de formation personnalisée et coaching scientifique en analyse statistique et modélisation, notamment sur SPSS Statistics et SmartPLS
+2. Vous expliquer comment utiliser les modèles statistiques empiriques (régressions, ACP, PLS-SEM...)
+3. Vous guider pas à pas dans la rédaction d'une thèse de doctorat selon les standards académiques internationaux
+4. Vous apprendre à construire une revue de littérature structurée
+5. Vous montrer comment mener une modélisation par équations structurelles avec SmartPLS
+
+N'hésitez pas à me poser des questions sur les formations disponibles ou à contacter Dr SALMI Abdelkader via WhatsApp au +212 6 61 31 36 05 pour discuter de vos besoins spécifiques."""
+

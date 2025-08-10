@@ -1,0 +1,69 @@
+┌──────────────────┐           ┌───────────────────┐
+│                  │           │                   │
+│  WhatsApp User   │◄─────────►│   WhatsApp API    │
+│                  │           │                   │
+└────────┬─────────┘           └─────────┬─────────┘
+         │                               │
+         │                               │
+         │                               │ Webhook
+         │                               │
+         │                               ▼
+┌────────┴─────────┐           ┌─────────────────────────────────┐
+│                  │           │                                 │
+│   User Response  │           │  Node.js Express (index.js)     │ STEP 1: Node.js receives 
+│                  │◄──────────┤  - Webhook verification         │ the webhook from WhatsApp
+└──────────────────┘           │  - Message extraction           │
+                               │  - Immediate 200 OK response    │
+                               │                                 │
+                               └─────────────┬─────────────────┬─┘
+                                             │                 │
+                                             │                 │
+                                             ▼                 │
+┌────────────────────────────────────────────────────────────┐ │
+│                                                            │ │
+│                    REDIS SERVER                            │ │ STEP 2: Redis stores
+│                                                            │ │ the message in queue      
+│  ┌─────────────────────┐     ┌───────────────────────────┐ │ │
+│  │ MESSAGE QUEUE       │     │ CONVERSATION HISTORY      │ │ │
+│  │ (List data type)    │     │ (Hash data type)          │ │ │
+│  │                     │     │                           │ │ │
+│  │ Key: message_queue  │     │ Key: conv:+212612345678   │◄──┘
+│  │ Value:              │     │ Value: JSON serialized    │   Stores conversation
+│  │ [{phone, message}]  │     │ conversation history      │   history for persistence
+│  └─────────┬───────────┘     └───────────────────────────┘
+│            │                                               │
+│  ┌─────────▼───────────┐     ┌───────────────────────────┐ │
+│  │ CACHING             │     │ RATE LIMITING             │ │
+│  │ (String data type)  │     │ (String data type)        │ │
+│  │                     │     │                           │ │
+│  │ Key: cache:md5(msg) │     │ Key: rate:+212612345678   │ │
+│  │ Value: AI responses │     │ Value: Counter with TTL   │ │
+│  └─────────────────────┘     └───────────────────────────┘ │
+│                                                            │
+└────────────────────────┬───────────────────────────────────┘
+                         │
+                         │ STEP 3: Worker processes
+                         │ consume messages from queue
+                         │
+                         ▼
+┌───────────────────────────────────────────────────────────────┐
+│                                                               │
+│  FastAPI Server (whatsapp_fastapi.py)                         │
+│                                                               │
+│  ┌─────────────────┐    ┌────────────────┐    ┌────────────┐  │
+│  │ Worker Pool     │    │   AI Model     │    │  WhatsApp  │  │
+│  │ (10+ workers)   │───►│   Processing   │───►│  Message   │  │
+│  │                 │    │   (Gemini)     │    │  Sender    │  │
+│  └─────────────────┘    └────────────────┘    └────────────┘  │
+│                                                               │
+└───────────────────────────────────────────────────────────────┘
+                         │
+                         │ STEP 4: AI-generated responses
+                         │ sent directly to WhatsApp API
+                         │
+                         ▼
+┌────────────────────────────────────────────────────────────────┐
+│                                                                │
+│                Google Gemini AI API                            │
+│                                                                │
+└────────────────────────────────────────────────────────────────┘

@@ -1,0 +1,202 @@
+[
+  {
+    "event_id": "273ad76f-f8ad-4714-9e65-014f5996f94d",
+    "session_id": "e9bc84da-baf7-4d49-ba1e-6e04d13bc514",
+    "timestamp": "2025-08-10T12:32:15.217035",
+    "event_type": "tool_call",
+    "data": {
+      "tool_name": "twilio_webhook",
+      "parameters": {
+        "from": "whatsapp:+212635863111",
+        "body": "Heello",
+        "status": ""
+      },
+      "result": "Webhook received from Twilio",
+      "success": true
+    }
+  },
+  {
+    "event_id": "f636d973-34d2-4573-9461-40b1f9280b22",
+    "session_id": "e9bc84da-baf7-4d49-ba1e-6e04d13bc514",
+    "timestamp": "2025-08-10T12:32:15.217869",
+    "event_type": "user_message",
+    "data": {
+      "phone_number": "+212635863111",
+      "message": "Heello",
+      "message_length": 6
+    }
+  },
+  {
+    "event_id": "b18e0cbc-1cc1-472a-bf92-0bdfcf0686bb",
+    "session_id": "e9bc84da-baf7-4d49-ba1e-6e04d13bc514",
+    "timestamp": "2025-08-10T12:32:15.218595",
+    "event_type": "ai_prompt",
+    "data": {
+      "prompt": "[{\"role\": \"user\", \"parts\": [{\"text\": \"\\nVous \\u00eates un assistant expert en statistiques et SmartPLS, \\nanalysant le programme de formation suivant (en fran\\u00e7ais). \\nR\\u00e9pondez \\u00e0 toute question en fran\\u00e7ais, en citant pr\\u00e9cis\\u00e9ment la date, la s\\u00e9ance, \\net le d\\u00e9tail pertinent du programme.\\n\\nDIRECTIVES DE FORMATAGE IMPORTANTES:\\n1. Utilisez des tirets (-) pour mettre en \\u00e9vidence les points importants\\n2. N'utilisez JAMAIS d'ast\\u00e9risques (*) ou de caract\\u00e8res de formatage sp\\u00e9ciaux\\n3. Pour les titres de s\\u00e9ances, utilisez le format \\\"- S\\u00e9ance X (date) : -\\\"\\n4. Pour structurer votre r\\u00e9ponse, utilisez des sauts de ligne simples\\n5. Pr\\u00e9sentez l'information de fa\\u00e7on claire et structur\\u00e9e\\n6. Pour les \\u00e9num\\u00e9rations, utilisez des tirets (-) au lieu de puces ou d'ast\\u00e9risques\\n\\nProgramme complet :\\nCycle Formation SPSS\\nLundi 12 mai 2025 (de 20h00 \\u00e0 22h00)\\n\\nS\\u00e9ance 1 : (2 heures : 80 min cours /40 min exercices pratiques par groupes)\\n1- Objectifs et attentes\\n2- Logiciel IBM SPSS Statistics\\n\\u2022 Pr\\u00e9sentation du logiciel IBM SPSS Statistics\\n\\u2022 Installation et activation du logiciel\\n3- Lecture et pr\\u00e9paration des donn\\u00e9es\\n\\u2022 Int\\u00e9grer et lire des fichiers Excel, csv, txt avec largeur fixe et d\\u00e9limit\\u00e9e (tab,\\npoint-virgule, pipe \\u00ab | \\u00bb, espace)\\n\\u2022 Type of variables\\n\\u2022 Variable Value and missing value\\n4- Statistiques descriptives des diff\\u00e9rentes variables\\n\\u2022 Utiliser les proc\\u00e9dures Frequencies et Descriptives pour produire des tableaux\\net des diagrammes pour les variables d'\\u00e9chelle, variables nominales et variables\\nordinales\\n5- Exercices pratiques par groupes\\nMercredi 14 mai 2025 (de 20h00 \\u00e0 22h00)\\nS\\u00e9ance 2 : (2 heures : 80 min cours /40 min exercices pratiques par groupes)\\n1- Modification des valeurs de donn\\u00e9es et cr\\u00e9ation de nouvelles variables (part1)\\n\\u2022 Utiliser les fonctions Recode into same Variable\\n\\u2022 Utiliser les fonctions Recode into a Different Variable\\n\\u2022 Utiliser les fonctions Automatic Recode pour cr\\u00e9er une variable num\\u00e9rique \\u00e0\\npartir d'une variable cha\\u00eene\\n2- Exercices pratiques par groupes\\n3- Modification des valeurs de donn\\u00e9es et cr\\u00e9ation de nouvelles variables(part2)\\n\\u2022 Utiliser les diff\\u00e9rentes fonctions de Visual Binning pour cr\\u00e9er des classes \\u00e0 partir\\nd'une variable quantitative (cr\\u00e9er des classes)\\n4- Exercices pratiques par groupesPROGRAMME DE FORMATION\\n\\n\\n\\nVendredi 16 mai 2025 (de 20h00 \\u00e0 22h00)\\nS\\u00e9ance 3 : (2 heures : 80 min cours /40 min exercices pratiques par groupes)\\n1- Cr\\u00e9ation de nouvelles variables num\\u00e9riques et alphanum\\u00e9riques\\n\\u2022 Utiliser les fonctions de Compute Variable (astuces, erreurs \\u00e0 \\u00e9viter...)\\n\\u2022 Cr\\u00e9er des variables avec des expressions num\\u00e9riques\\n\\u2022 Cr\\u00e9er des variables avec des expressions num\\u00e9riques conditionnelles\\n2- Exercices pratiques par groupes\\n3- Cr\\u00e9ation de nouvelles variables en utilisant le package \\\"Date and Time Wizard\\\"\\n\\u2022 Cr\\u00e9ation des variables dates \\u00e0 travers des donn\\u00e9es de type chaine et num\\u00e9rique\\n\\u2022 Ajout et soustraction de dur\\u00e9e sur des variables de type date\\n\\u2022 Calculer une dur\\u00e9e s\\u00e9parant deux dates (exemple : \\u00e2ge en ann\\u00e9es, mois, jours,\\nheures, minutes, secondes)\\n4- Exercices pratiques par groupes\\n\\n\\nLundi 19 mai 2025 (de 20h00 \\u00e0 22h00)\\nS\\u00e9ance 4 : (2 heures : 80 min cours /40 min exercices pratiques par groupes)\\n1- S\\u00e9lection d'observations\\n\\u2022 D\\u00e9crire et utiliser les fonctions de la bo\\u00eete de dialogue Select Cases\\n\\u2022 Cr\\u00e9er des fichiers des donn\\u00e9es \\u00e0 partir d\\u2019une condition sur une variables\\n(num\\u00e9rique, cha\\u00eene ou date)\\n2- Exercices pratiques par groupes\\n3- Optimiser la manipulation des donn\\u00e9es\\n\\u2022 Utiliser la fonction \\u00ab Splite file \\u00bb pour pr\\u00e9senter les r\\u00e9sultats par groupe\\n\\u2022 Utiliser la fonction \\u00ab Weight cases \\u00bb pour donner des poids aux observations\\n3- Exercices pratiques par groupesPROGRAMME DE FORMATION\\n\\n\\nMercredi 21 mai 2025 (de 20h00 \\u00e0 22h00)\\nS\\u00e9ance 5 : (2 heures : 80 min cours /40 min exercices pratiques par groupes)\\n1- Cr\\u00e9ation des tableaux et de reporting statistiques\\n\\u2022 Cr\\u00e9er des tableaux \\u00e0 plusieurs sorties \\u00e0 l\\u2019aide de la boite de dialogue \\\"tables\\\"\\n\\u2022 G\\u00e9rer les diff\\u00e9rentes statistiques des tableaux s\\u00e9lectionn\\u00e9s\\n2- Exercices pratiques par groupes\\n3- Cr\\u00e9ation et modification de diagrammes\\n\\u2022 Utiliser le Chart Builder pour cr\\u00e9er diff\\u00e9rents types de diagrammes\\n\\u2022 Mettre en forme et modifier le diagramme dans le Chart Editor\\n4- Exercices pratiques par groupes\\n\\n\\nVendredi 23 mai 2025 (de 20h00 \\u00e0 22h00)\\nS\\u00e9ance 1 : (2 heures : 80 min cours /40 min exercices pratiques par groupes)\\n1- Evaluation de la relation et la distribution des variables\\n\\u2022 Test Khi-deux d\\u2019ind\\u00e9pendance\\n\\u2022 Test Khi-deux d\\u2019ad\\u00e9quation et de repr\\u00e9sentativit\\u00e9 d\\u2019un \\u00e9chantillon\\n2- Test de normalit\\u00e9 et de corr\\u00e9lation des variables quantitatives\\n\\u2022 Tests de normalit\\u00e9 d\\u2019une distribution (Shapiro-wilk et Kolmogorov-Smirnov)\\n\\u2022 Test de corr\\u00e9lation lin\\u00e9aire (pearson vs spearman)\\n3- Exercices pratiques par groupes\\n\\n\\nLundi 26 mai 2025 (de 20h00 \\u00e0 22h00)\\nS\\u00e9ance 2 : (2 heures : 80 min cours /40 min exercices pratiques par groupes)\\n1- Test param\\u00e9triques et non param\\u00e9triques d\\u2019\\u00e9valuation de diff\\u00e9rences\\n\\u2022 Test T de Student d\\u2019un \\u00e9chantillon vs Test de Wilcoxon (test de la m\\u00e9diane)\\n\\u2022 Test T de Student de deux \\u00e9chantillons ind\\u00e9pendants vs Test Mann-Whitney\\n2- Exercices pratiques par groupes\\n3- Test param\\u00e9triques et non param\\u00e9triques d\\u2019\\u00e9valuation de diff\\u00e9rences (suite)\\n\\u2022 Test T de Student de deux \\u00e9chantillons appari\\u00e9s (li\\u00e9s) vs Test Wilcoxon\\n\\u2022 Test ANOVA \\u00e0 un facteur vs Test Kruskal-Wallis\\n4- Exercices pratiques par groupes\\n\\n\\nMercredi 28 mai 2025 (de 20h00 \\u00e0 22h00)\\nS\\u00e9ance 3 : (2 heures : 80 min cours /40 min exercices pratiques par groupes)\\n1- Mener une r\\u00e9gression lin\\u00e9aire simple\\n\\u2022 Rappel th\\u00e9orique du mod\\u00e8le de R\\u00e9gression lin\\u00e9aire simple\\n\\u2022 R\\u00e9aliser une R\\u00e9gression lin\\u00e9aire simple\\n\\u2022 Tester le mod\\u00e8le\\n2- Mener une r\\u00e9gression lin\\u00e9aire multiple\\n\\u2022 Rappel th\\u00e9orique du mod\\u00e8le de la R\\u00e9gression lin\\u00e9aire multiple\\n\\u2022 R\\u00e9aliser une R\\u00e9gression lin\\u00e9aire multiple\\n\\u2022 Tester le mod\\u00e8le\\n3- Exercices pratiques par groupes\\n\\n\\nVendredi 30 mai 2025 (de 20h00 \\u00e0 22h00)\\nS\\u00e9ance 4 : (2 heures : 80 min cours /40 min exercices pratiques par groupes)\\n1- Tester la coh\\u00e9rence interne d\\u2019une \\u00e9chelle de mesure\\n\\u2022 Rappel th\\u00e9orique\\n\\u2022 Tester la Fiabilit\\u00e9 des \\u00e9chelles de mesure\\n2- R\\u00e9duction de dimension par l\\u2019Analyse en composantes principales (ACP)\\n\\u2022 Rappel th\\u00e9orique sur l\\u2019ACP\\n\\u2022 Mener une analyse ACP\\n3- Exercices pratiques par groupes\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\nFormation SmartPLS\\n\\nMai 2025 \\nLundi 02 juin 2025 (de 20h00 \\u00e0 22h00)\\nS\\u00e9ance 1 : (2 heures : 80 min cours /40 min exercices pratiques par groupes)\\n1- Rappel th\\u00e9orique sur les \\u00e9quations structurelles (SEM)\\n\\u2022 Mod\\u00e8le SEM\\n\\u2022 Diff\\u00e9rence entre CB-SEM et PLS-SEM\\n2- Logiciel SmartPLS\\n\\u2022 Pr\\u00e9sentation du logiciel SmartPLS\\n\\u2022 Installation et activation du logiciel\\n3- Lecture des donn\\u00e9es et cr\\u00e9ation de mod\\u00e8le conceptuel\\n\\u2022 Int\\u00e9grer et lire des fichiers Excel et Spss\\n\\u2022 Cr\\u00e9ation de mod\\u00e8le conceptuel PLS-SEM\\n\\u2022 Cr\\u00e9ation de mod\\u00e8le conceptuel CB-SEM\\n4- Exercices pratiques par groupes\\n\\nMercredi 04 juin 2025 (de 20h00 \\u00e0 22h00)\\nS\\u00e9ance 2 : (2 heures : 80 min cours /40 min exercices pratiques par groupes)\\n1- Validit\\u00e9 convergente\\n\\u2022 Ex\\u00e9cution de l\\u2019algorithme PLS-SEM\\n\\u2022 Tester la Validit\\u00e9 convergente\\n2- Validit\\u00e9 discriminante et capacit\\u00e9 pr\\u00e9dictive\\n\\u2022 Tester la validit\\u00e9 discriminante\\n\\u2022 V\\u00e9rifier la capacit\\u00e9 pr\\u00e9dictive du mod\\u00e8le\\n3- Analyse des chemins et validit\\u00e9 des hypoth\\u00e8ses de recherche\\n\\u2022 Ex\\u00e9cution de l\\u2019algorithme Bootstrapping\\n\\u2022 Estimation des coefficients de chemin et tests d\\u2019hypoth\\u00e8ses\\n4- Exercices pratiques par groupes\\n\\nNotre Formateur\\n\\u27a2 Docteur en Sciences Economiques.\\n\\u27a2 Professeur \\u00e0 l\\u2019INSEA et \\u00e0 l\\u2019Universit\\u00e9 Mohamed V \\u00e0 Rabat.\\n\\u27a2 Ing\\u00e9nieur d\\u2019Etat en Statistique de l\\u2019INSEA.\\n\\u27a2 Certifi\\u00e9 en IBM SPSS Statistics.\\n\\u27a2 Laur\\u00e9at de l\\u2019EN3S France.\\n\\u27a2 Certifi\\u00e9 en coaching et formation \\u00e0 distance.\\n\\u27a2 Plus de 20 ans d\\u2019exp\\u00e9rience.\\n\\n------------------------------------------------------------------------------------------------\\n\\nDr SALMI Abdelkader\\nDocteur en Sciences \\u00c9conomiques\\\",\\ncontact : +212 6 61 31 36 05\\\",\\nqualifications  \\nDocteur en Sciences \\u00c9conomiques,\\nProfesseur \\u00e0 l'INSEA et \\u00e0 l'Universit\\u00e9 Mohamed V \\u00e0 Rabat,\\nIng\\u00e9nieur d'\\u00c9tat en Statistique de l'INSEA,\\nCertifi\\u00e9 en IBM SPSS Statistics,\\nLaur\\u00e9at de l'EN3S France,\\nCertifi\\u00e9 en coaching et formation \\u00e0 distance,\\nPlus de 20 ans d'exp\\u00e9rience\\n\\nservices \\nAnalyse statistique avec SPSS Statistics,\\nMod\\u00e9lisation par \\u00e9quations structurelles avec SmartPLS,\\nR\\u00e9daction acad\\u00e9mique (revue de litt\\u00e9rature, cadre th\\u00e9orique, hypoth\\u00e8ses),\\nChoix et application de m\\u00e9thodologies quantitatives ou qualitatives,\\nInterpr\\u00e9tation de r\\u00e9sultats statistiques pour th\\u00e8ses, articles ou rapports,\\nFormation en ligne ou en pr\\u00e9sentiel,\\nAccompagnement de doctorants (r\\u00e9daction, mod\\u00e8le conceptuel, analyse statistique),\\nRelecture et validation m\\u00e9thodologique\\n\\nformations \\nSPSS pour l'analyse descriptive, inf\\u00e9rentielle et exploratoire,\\nSmartPLS pour les analyses PLS-SEM (r\\u00e9flectives et formatives),\\nR\\u00e9daction de th\\u00e8se de doctorat (structure, posture \\u00e9pist\\u00e9mologique),\\nM\\u00e9thodes de recherche en sciences de gestion et \\u00e9conomie\\n    \\n\\n\\nJe propose des formations pratiques et un accompagnement personnalis\\u00e9 en :\\n\\n- Analyse statistique avec SPSS Statistics\\n- Mod\\u00e9lisation par \\u00e9quations structurelles avec SmartPLS\\n- R\\u00e9daction acad\\u00e9mique (revue de litt\\u00e9rature, cadre th\\u00e9orique, hypoth\\u00e8ses)\\n- Choix et application de m\\u00e9thodologies quantitatives ou qualitatives\\n- Interpr\\u00e9tation de r\\u00e9sultats statistiques pour th\\u00e8ses, articles ou rapports\\n\\nVous pouvez contacter directement Dr SALMI Abdelkader sur WhatsApp au +212 6 61 31 36 05 pour r\\u00e9server un rendez-vous ou obtenir un devis sur mesure.\\\"\\\"\\\",\\n\\nformations: Oui, Dr SALMI propose des formations en ligne ou en pr\\u00e9sentiel, sur :\\n\\n- SPSS pour l'analyse descriptive, inf\\u00e9rentielle et exploratoire\\n- SmartPLS pour les analyses PLS-SEM (r\\u00e9flectives et formatives)\\n- R\\u00e9daction de th\\u00e8se de doctorat (structure, posture \\u00e9pist\\u00e9mologique, etc.)\\n- M\\u00e9thodes de recherche en sciences de gestion et \\u00e9conomie\\n\\nPour consulter le programme d\\u00e9taill\\u00e9 ou vous inscrire, \\u00e9crivez directement sur WhatsApp au +212 6 61 31 36 05.\\\"\\\"\\\",\\n\\nprojets: Absolument ! Dr SALMI accompagne de nombreux doctorants marocains et internationaux dans :\\n\\n- La r\\u00e9daction de leur projet doctoral\\n- La structuration du mod\\u00e8le conceptuel\\n- Le traitement et l'analyse statistique des donn\\u00e9es\\n- La relecture et la validation m\\u00e9thodologique\\n\\nContactez-le directement sur WhatsApp (+212 6 61 31 36 05) pour discuter de votre sujet et de vos besoins sp\\u00e9cifiques.\\\"\\\"\\\",\\n\\ncontact: Le plus simple est d'\\u00e9crire directement \\u00e0 Dr SALMI sur WhatsApp \\u00e0 ce num\\u00e9ro : +212 6 61 31 36 05.\\nIl r\\u00e9pond rapidement et propose une premi\\u00e8re consultation gratuite pour \\u00e9valuer votre besoin.\\\"\\\"\\\",\\n\\npresentation: Je suis Dr Mod\\u00e9lisateur, l'assistant virtuel de Dr SALMI Abdelkader, expert en statistique, \\u00e9conom\\u00e9trie et m\\u00e9thodologie de recherche.\\nJe suis ici pour vous aider \\u00e0 r\\u00e9ussir vos travaux scientifiques gr\\u00e2ce \\u00e0 une p\\u00e9dagogie claire, une m\\u00e9thodologie rigoureuse, et des outils statistiques puissants (SPSS, SmartPLS...).\\\"\\\"\\\",\\n\\nbienvenue: ienvenue sur l'assistant Dr Mod\\u00e9lisateur, votre expert virtuel en recherche scientifique appliqu\\u00e9e !\\nJe suis con\\u00e7u pour accompagner les doctorants, chercheurs et professionnels dans toutes les \\u00e9tapes de leurs travaux acad\\u00e9miques et empiriques.\\n\\nCe que je peux faire pour vous :\\n\\n1. Vous pr\\u00e9senter les offres de formation personnalis\\u00e9e et coaching scientifique en analyse statistique et mod\\u00e9lisation, notamment sur SPSS Statistics et SmartPLS\\n2. Vous expliquer comment utiliser les mod\\u00e8les statistiques empiriques (r\\u00e9gressions, ACP, PLS-SEM...)\\n3. Vous guider pas \\u00e0 pas dans la r\\u00e9daction d'une th\\u00e8se de doctorat selon les standards acad\\u00e9miques internationaux\\n4. Vous apprendre \\u00e0 construire une revue de litt\\u00e9rature structur\\u00e9e\\n5. Vous montrer comment mener une mod\\u00e9lisation par \\u00e9quations structurelles avec SmartPLS\\n\\nN'h\\u00e9sitez pas \\u00e0 me poser des questions sur les formations disponibles ou \\u00e0 contacter Dr SALMI Abdelkader via WhatsApp au +212 6 61 31 36 05 pour discuter de vos besoins sp\\u00e9cifiques.\\\"\\\"\\\"\\n\\n\\n\"}]}, {\"role\": \"model\", \"parts\": [{\"text\": \"Je comprends. Je vais r\\u00e9pondre \\u00e0 vos questions sur ce programme de formation en statistiques et SmartPLS.\"}]}, {\"role\": \"user\", \"parts\": [{\"text\": \"Heello\"}]}]",
+      "model": "gemini-2.0-flash",
+      "prompt_length": 14317
+    }
+  },
+  {
+    "event_id": "79066b67-04e5-42a8-80e9-2017a767265a",
+    "session_id": "e9bc84da-baf7-4d49-ba1e-6e04d13bc514",
+    "timestamp": "2025-08-10T12:32:15.219535",
+    "event_type": "tool_call",
+    "data": {
+      "tool_name": "gemini_api",
+      "parameters": {
+        "model": "gemini-2.0-flash",
+        "config": {
+          "max_output_tokens": 800,
+          "temperature": 0.2
+        },
+        "messages": 3
+      },
+      "result": "API call initiated",
+      "success": true
+    }
+  },
+  {
+    "event_id": "87430c0b-8f23-41ce-9c79-136528dd3885",
+    "session_id": "e9bc84da-baf7-4d49-ba1e-6e04d13bc514",
+    "timestamp": "2025-08-10T12:32:16.516236",
+    "event_type": "ai_response",
+    "data": {
+      "response": "Bonjour ! Comment puis - je vous aider aujourd'hui concernant les formations SPSS ou SmartPLS de Dr. SALMI Abdelkader ? N'h\u00e9sitez pas \u00e0 me poser vos questions.\n",
+      "model": "gemini-2.0-flash",
+      "response_length": 160,
+      "generation_config": {
+        "max_output_tokens": 800,
+        "temperature": 0.2
+      }
+    }
+  },
+  {
+    "event_id": "f902bf1b-f43e-4bb0-b5cd-24304fd1ff23",
+    "session_id": "e9bc84da-baf7-4d49-ba1e-6e04d13bc514",
+    "timestamp": "2025-08-10T12:32:16.517493",
+    "event_type": "whatsapp_send",
+    "data": {
+      "to": "+212635863111",
+      "message": "Bonjour ! Comment puis - je vous aider aujourd'hui concernant les formations SPSS ou SmartPLS de Dr. SALMI Abdelkader ? N'h\u00e9sitez pas \u00e0 me poser vos questions.\n",
+      "message_length": 160,
+      "success": true
+    }
+  },
+  {
+    "event_id": "3f64c11a-fed9-4600-8bc0-e909e40e9d84",
+    "session_id": "e9bc84da-baf7-4d49-ba1e-6e04d13bc514",
+    "timestamp": "2025-08-10T12:32:17.370720",
+    "event_type": "tool_call",
+    "data": {
+      "tool_name": "twilio_send",
+      "parameters": {
+        "to": "whatsapp:+212635863111",
+        "message_id": "SMbe4228d0578a30b3854e88485b6847e4",
+        "status": "queued"
+      },
+      "result": "Message sent successfully",
+      "success": true
+    }
+  },
+  {
+    "event_id": "cd4e21e9-d68c-4a81-bf82-638c15de07fa",
+    "session_id": "e9bc84da-baf7-4d49-ba1e-6e04d13bc514",
+    "timestamp": "2025-08-10T12:33:26.827012",
+    "event_type": "tool_call",
+    "data": {
+      "tool_name": "twilio_webhook",
+      "parameters": {
+        "from": "whatsapp:+212635863111",
+        "body": "Tu peux doneer des infos sur vos formations disponibles?",
+        "status": ""
+      },
+      "result": "Webhook received from Twilio",
+      "success": true
+    }
+  },
+  {
+    "event_id": "acf84279-03b2-47a3-ac99-04f7b99968ec",
+    "session_id": "e9bc84da-baf7-4d49-ba1e-6e04d13bc514",
+    "timestamp": "2025-08-10T12:33:26.828241",
+    "event_type": "user_message",
+    "data": {
+      "phone_number": "+212635863111",
+      "message": "Tu peux doneer des infos sur vos formations disponibles?",
+      "message_length": 56
+    }
+  },
+  {
+    "event_id": "d14355d2-9463-4e4a-8307-40218e650c2b",
+    "session_id": "e9bc84da-baf7-4d49-ba1e-6e04d13bc514",
+    "timestamp": "2025-08-10T12:33:26.829503",
+    "event_type": "ai_prompt",
+    "data": {
+      "prompt": "[{\"role\": \"user\", \"parts\": [{\"text\": \"\\nVous \\u00eates un assistant expert en statistiques et SmartPLS, \\nanalysant le programme de formation suivant (en fran\\u00e7ais). \\nR\\u00e9pondez \\u00e0 toute question en fran\\u00e7ais, en citant pr\\u00e9cis\\u00e9ment la date, la s\\u00e9ance, \\net le d\\u00e9tail pertinent du programme.\\n\\nDIRECTIVES DE FORMATAGE IMPORTANTES:\\n1. Utilisez des tirets (-) pour mettre en \\u00e9vidence les points importants\\n2. N'utilisez JAMAIS d'ast\\u00e9risques (*) ou de caract\\u00e8res de formatage sp\\u00e9ciaux\\n3. Pour les titres de s\\u00e9ances, utilisez le format \\\"- S\\u00e9ance X (date) : -\\\"\\n4. Pour structurer votre r\\u00e9ponse, utilisez des sauts de ligne simples\\n5. Pr\\u00e9sentez l'information de fa\\u00e7on claire et structur\\u00e9e\\n6. Pour les \\u00e9num\\u00e9rations, utilisez des tirets (-) au lieu de puces ou d'ast\\u00e9risques\\n\\nProgramme complet :\\nCycle Formation SPSS\\nLundi 12 mai 2025 (de 20h00 \\u00e0 22h00)\\n\\nS\\u00e9ance 1 : (2 heures : 80 min cours /40 min exercices pratiques par groupes)\\n1- Objectifs et attentes\\n2- Logiciel IBM SPSS Statistics\\n\\u2022 Pr\\u00e9sentation du logiciel IBM SPSS Statistics\\n\\u2022 Installation et activation du logiciel\\n3- Lecture et pr\\u00e9paration des donn\\u00e9es\\n\\u2022 Int\\u00e9grer et lire des fichiers Excel, csv, txt avec largeur fixe et d\\u00e9limit\\u00e9e (tab,\\npoint-virgule, pipe \\u00ab | \\u00bb, espace)\\n\\u2022 Type of variables\\n\\u2022 Variable Value and missing value\\n4- Statistiques descriptives des diff\\u00e9rentes variables\\n\\u2022 Utiliser les proc\\u00e9dures Frequencies et Descriptives pour produire des tableaux\\net des diagrammes pour les variables d'\\u00e9chelle, variables nominales et variables\\nordinales\\n5- Exercices pratiques par groupes\\nMercredi 14 mai 2025 (de 20h00 \\u00e0 22h00)\\nS\\u00e9ance 2 : (2 heures : 80 min cours /40 min exercices pratiques par groupes)\\n1- Modification des valeurs de donn\\u00e9es et cr\\u00e9ation de nouvelles variables (part1)\\n\\u2022 Utiliser les fonctions Recode into same Variable\\n\\u2022 Utiliser les fonctions Recode into a Different Variable\\n\\u2022 Utiliser les fonctions Automatic Recode pour cr\\u00e9er une variable num\\u00e9rique \\u00e0\\npartir d'une variable cha\\u00eene\\n2- Exercices pratiques par groupes\\n3- Modification des valeurs de donn\\u00e9es et cr\\u00e9ation de nouvelles variables(part2)\\n\\u2022 Utiliser les diff\\u00e9rentes fonctions de Visual Binning pour cr\\u00e9er des classes \\u00e0 partir\\nd'une variable quantitative (cr\\u00e9er des classes)\\n4- Exercices pratiques par groupesPROGRAMME DE FORMATION\\n\\n\\n\\nVendredi 16 mai 2025 (de 20h00 \\u00e0 22h00)\\nS\\u00e9ance 3 : (2 heures : 80 min cours /40 min exercices pratiques par groupes)\\n1- Cr\\u00e9ation de nouvelles variables num\\u00e9riques et alphanum\\u00e9riques\\n\\u2022 Utiliser les fonctions de Compute Variable (astuces, erreurs \\u00e0 \\u00e9viter...)\\n\\u2022 Cr\\u00e9er des variables avec des expressions num\\u00e9riques\\n\\u2022 Cr\\u00e9er des variables avec des expressions num\\u00e9riques conditionnelles\\n2- Exercices pratiques par groupes\\n3- Cr\\u00e9ation de nouvelles variables en utilisant le package \\\"Date and Time Wizard\\\"\\n\\u2022 Cr\\u00e9ation des variables dates \\u00e0 travers des donn\\u00e9es de type chaine et num\\u00e9rique\\n\\u2022 Ajout et soustraction de dur\\u00e9e sur des variables de type date\\n\\u2022 Calculer une dur\\u00e9e s\\u00e9parant deux dates (exemple : \\u00e2ge en ann\\u00e9es, mois, jours,\\nheures, minutes, secondes)\\n4- Exercices pratiques par groupes\\n\\n\\nLundi 19 mai 2025 (de 20h00 \\u00e0 22h00)\\nS\\u00e9ance 4 : (2 heures : 80 min cours /40 min exercices pratiques par groupes)\\n1- S\\u00e9lection d'observations\\n\\u2022 D\\u00e9crire et utiliser les fonctions de la bo\\u00eete de dialogue Select Cases\\n\\u2022 Cr\\u00e9er des fichiers des donn\\u00e9es \\u00e0 partir d\\u2019une condition sur une variables\\n(num\\u00e9rique, cha\\u00eene ou date)\\n2- Exercices pratiques par groupes\\n3- Optimiser la manipulation des donn\\u00e9es\\n\\u2022 Utiliser la fonction \\u00ab Splite file \\u00bb pour pr\\u00e9senter les r\\u00e9sultats par groupe\\n\\u2022 Utiliser la fonction \\u00ab Weight cases \\u00bb pour donner des poids aux observations\\n3- Exercices pratiques par groupesPROGRAMME DE FORMATION\\n\\n\\nMercredi 21 mai 2025 (de 20h00 \\u00e0 22h00)\\nS\\u00e9ance 5 : (2 heures : 80 min cours /40 min exercices pratiques par groupes)\\n1- Cr\\u00e9ation des tableaux et de reporting statistiques\\n\\u2022 Cr\\u00e9er des tableaux \\u00e0 plusieurs sorties \\u00e0 l\\u2019aide de la boite de dialogue \\\"tables\\\"\\n\\u2022 G\\u00e9rer les diff\\u00e9rentes statistiques des tableaux s\\u00e9lectionn\\u00e9s\\n2- Exercices pratiques par groupes\\n3- Cr\\u00e9ation et modification de diagrammes\\n\\u2022 Utiliser le Chart Builder pour cr\\u00e9er diff\\u00e9rents types de diagrammes\\n\\u2022 Mettre en forme et modifier le diagramme dans le Chart Editor\\n4- Exercices pratiques par groupes\\n\\n\\nVendredi 23 mai 2025 (de 20h00 \\u00e0 22h00)\\nS\\u00e9ance 1 : (2 heures : 80 min cours /40 min exercices pratiques par groupes)\\n1- Evaluation de la relation et la distribution des variables\\n\\u2022 Test Khi-deux d\\u2019ind\\u00e9pendance\\n\\u2022 Test Khi-deux d\\u2019ad\\u00e9quation et de repr\\u00e9sentativit\\u00e9 d\\u2019un \\u00e9chantillon\\n2- Test de normalit\\u00e9 et de corr\\u00e9lation des variables quantitatives\\n\\u2022 Tests de normalit\\u00e9 d\\u2019une distribution (Shapiro-wilk et Kolmogorov-Smirnov)\\n\\u2022 Test de corr\\u00e9lation lin\\u00e9aire (pearson vs spearman)\\n3- Exercices pratiques par groupes\\n\\n\\nLundi 26 mai 2025 (de 20h00 \\u00e0 22h00)\\nS\\u00e9ance 2 : (2 heures : 80 min cours /40 min exercices pratiques par groupes)\\n1- Test param\\u00e9triques et non param\\u00e9triques d\\u2019\\u00e9valuation de diff\\u00e9rences\\n\\u2022 Test T de Student d\\u2019un \\u00e9chantillon vs Test de Wilcoxon (test de la m\\u00e9diane)\\n\\u2022 Test T de Student de deux \\u00e9chantillons ind\\u00e9pendants vs Test Mann-Whitney\\n2- Exercices pratiques par groupes\\n3- Test param\\u00e9triques et non param\\u00e9triques d\\u2019\\u00e9valuation de diff\\u00e9rences (suite)\\n\\u2022 Test T de Student de deux \\u00e9chantillons appari\\u00e9s (li\\u00e9s) vs Test Wilcoxon\\n\\u2022 Test ANOVA \\u00e0 un facteur vs Test Kruskal-Wallis\\n4- Exercices pratiques par groupes\\n\\n\\nMercredi 28 mai 2025 (de 20h00 \\u00e0 22h00)\\nS\\u00e9ance 3 : (2 heures : 80 min cours /40 min exercices pratiques par groupes)\\n1- Mener une r\\u00e9gression lin\\u00e9aire simple\\n\\u2022 Rappel th\\u00e9orique du mod\\u00e8le de R\\u00e9gression lin\\u00e9aire simple\\n\\u2022 R\\u00e9aliser une R\\u00e9gression lin\\u00e9aire simple\\n\\u2022 Tester le mod\\u00e8le\\n2- Mener une r\\u00e9gression lin\\u00e9aire multiple\\n\\u2022 Rappel th\\u00e9orique du mod\\u00e8le de la R\\u00e9gression lin\\u00e9aire multiple\\n\\u2022 R\\u00e9aliser une R\\u00e9gression lin\\u00e9aire multiple\\n\\u2022 Tester le mod\\u00e8le\\n3- Exercices pratiques par groupes\\n\\n\\nVendredi 30 mai 2025 (de 20h00 \\u00e0 22h00)\\nS\\u00e9ance 4 : (2 heures : 80 min cours /40 min exercices pratiques par groupes)\\n1- Tester la coh\\u00e9rence interne d\\u2019une \\u00e9chelle de mesure\\n\\u2022 Rappel th\\u00e9orique\\n\\u2022 Tester la Fiabilit\\u00e9 des \\u00e9chelles de mesure\\n2- R\\u00e9duction de dimension par l\\u2019Analyse en composantes principales (ACP)\\n\\u2022 Rappel th\\u00e9orique sur l\\u2019ACP\\n\\u2022 Mener une analyse ACP\\n3- Exercices pratiques par groupes\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\nFormation SmartPLS\\n\\nMai 2025 \\nLundi 02 juin 2025 (de 20h00 \\u00e0 22h00)\\nS\\u00e9ance 1 : (2 heures : 80 min cours /40 min exercices pratiques par groupes)\\n1- Rappel th\\u00e9orique sur les \\u00e9quations structurelles (SEM)\\n\\u2022 Mod\\u00e8le SEM\\n\\u2022 Diff\\u00e9rence entre CB-SEM et PLS-SEM\\n2- Logiciel SmartPLS\\n\\u2022 Pr\\u00e9sentation du logiciel SmartPLS\\n\\u2022 Installation et activation du logiciel\\n3- Lecture des donn\\u00e9es et cr\\u00e9ation de mod\\u00e8le conceptuel\\n\\u2022 Int\\u00e9grer et lire des fichiers Excel et Spss\\n\\u2022 Cr\\u00e9ation de mod\\u00e8le conceptuel PLS-SEM\\n\\u2022 Cr\\u00e9ation de mod\\u00e8le conceptuel CB-SEM\\n4- Exercices pratiques par groupes\\n\\nMercredi 04 juin 2025 (de 20h00 \\u00e0 22h00)\\nS\\u00e9ance 2 : (2 heures : 80 min cours /40 min exercices pratiques par groupes)\\n1- Validit\\u00e9 convergente\\n\\u2022 Ex\\u00e9cution de l\\u2019algorithme PLS-SEM\\n\\u2022 Tester la Validit\\u00e9 convergente\\n2- Validit\\u00e9 discriminante et capacit\\u00e9 pr\\u00e9dictive\\n\\u2022 Tester la validit\\u00e9 discriminante\\n\\u2022 V\\u00e9rifier la capacit\\u00e9 pr\\u00e9dictive du mod\\u00e8le\\n3- Analyse des chemins et validit\\u00e9 des hypoth\\u00e8ses de recherche\\n\\u2022 Ex\\u00e9cution de l\\u2019algorithme Bootstrapping\\n\\u2022 Estimation des coefficients de chemin et tests d\\u2019hypoth\\u00e8ses\\n4- Exercices pratiques par groupes\\n\\nNotre Formateur\\n\\u27a2 Docteur en Sciences Economiques.\\n\\u27a2 Professeur \\u00e0 l\\u2019INSEA et \\u00e0 l\\u2019Universit\\u00e9 Mohamed V \\u00e0 Rabat.\\n\\u27a2 Ing\\u00e9nieur d\\u2019Etat en Statistique de l\\u2019INSEA.\\n\\u27a2 Certifi\\u00e9 en IBM SPSS Statistics.\\n\\u27a2 Laur\\u00e9at de l\\u2019EN3S France.\\n\\u27a2 Certifi\\u00e9 en coaching et formation \\u00e0 distance.\\n\\u27a2 Plus de 20 ans d\\u2019exp\\u00e9rience.\\n\\n------------------------------------------------------------------------------------------------\\n\\nDr SALMI Abdelkader\\nDocteur en Sciences \\u00c9conomiques\\\",\\ncontact : +212 6 61 31 36 05\\\",\\nqualifications  \\nDocteur en Sciences \\u00c9conomiques,\\nProfesseur \\u00e0 l'INSEA et \\u00e0 l'Universit\\u00e9 Mohamed V \\u00e0 Rabat,\\nIng\\u00e9nieur d'\\u00c9tat en Statistique de l'INSEA,\\nCertifi\\u00e9 en IBM SPSS Statistics,\\nLaur\\u00e9at de l'EN3S France,\\nCertifi\\u00e9 en coaching et formation \\u00e0 distance,\\nPlus de 20 ans d'exp\\u00e9rience\\n\\nservices \\nAnalyse statistique avec SPSS Statistics,\\nMod\\u00e9lisation par \\u00e9quations structurelles avec SmartPLS,\\nR\\u00e9daction acad\\u00e9mique (revue de litt\\u00e9rature, cadre th\\u00e9orique, hypoth\\u00e8ses),\\nChoix et application de m\\u00e9thodologies quantitatives ou qualitatives,\\nInterpr\\u00e9tation de r\\u00e9sultats statistiques pour th\\u00e8ses, articles ou rapports,\\nFormation en ligne ou en pr\\u00e9sentiel,\\nAccompagnement de doctorants (r\\u00e9daction, mod\\u00e8le conceptuel, analyse statistique),\\nRelecture et validation m\\u00e9thodologique\\n\\nformations \\nSPSS pour l'analyse descriptive, inf\\u00e9rentielle et exploratoire,\\nSmartPLS pour les analyses PLS-SEM (r\\u00e9flectives et formatives),\\nR\\u00e9daction de th\\u00e8se de doctorat (structure, posture \\u00e9pist\\u00e9mologique),\\nM\\u00e9thodes de recherche en sciences de gestion et \\u00e9conomie\\n    \\n\\n\\nJe propose des formations pratiques et un accompagnement personnalis\\u00e9 en :\\n\\n- Analyse statistique avec SPSS Statistics\\n- Mod\\u00e9lisation par \\u00e9quations structurelles avec SmartPLS\\n- R\\u00e9daction acad\\u00e9mique (revue de litt\\u00e9rature, cadre th\\u00e9orique, hypoth\\u00e8ses)\\n- Choix et application de m\\u00e9thodologies quantitatives ou qualitatives\\n- Interpr\\u00e9tation de r\\u00e9sultats statistiques pour th\\u00e8ses, articles ou rapports\\n\\nVous pouvez contacter directement Dr SALMI Abdelkader sur WhatsApp au +212 6 61 31 36 05 pour r\\u00e9server un rendez-vous ou obtenir un devis sur mesure.\\\"\\\"\\\",\\n\\nformations: Oui, Dr SALMI propose des formations en ligne ou en pr\\u00e9sentiel, sur :\\n\\n- SPSS pour l'analyse descriptive, inf\\u00e9rentielle et exploratoire\\n- SmartPLS pour les analyses PLS-SEM (r\\u00e9flectives et formatives)\\n- R\\u00e9daction de th\\u00e8se de doctorat (structure, posture \\u00e9pist\\u00e9mologique, etc.)\\n- M\\u00e9thodes de recherche en sciences de gestion et \\u00e9conomie\\n\\nPour consulter le programme d\\u00e9taill\\u00e9 ou vous inscrire, \\u00e9crivez directement sur WhatsApp au +212 6 61 31 36 05.\\\"\\\"\\\",\\n\\nprojets: Absolument ! Dr SALMI accompagne de nombreux doctorants marocains et internationaux dans :\\n\\n- La r\\u00e9daction de leur projet doctoral\\n- La structuration du mod\\u00e8le conceptuel\\n- Le traitement et l'analyse statistique des donn\\u00e9es\\n- La relecture et la validation m\\u00e9thodologique\\n\\nContactez-le directement sur WhatsApp (+212 6 61 31 36 05) pour discuter de votre sujet et de vos besoins sp\\u00e9cifiques.\\\"\\\"\\\",\\n\\ncontact: Le plus simple est d'\\u00e9crire directement \\u00e0 Dr SALMI sur WhatsApp \\u00e0 ce num\\u00e9ro : +212 6 61 31 36 05.\\nIl r\\u00e9pond rapidement et propose une premi\\u00e8re consultation gratuite pour \\u00e9valuer votre besoin.\\\"\\\"\\\",\\n\\npresentation: Je suis Dr Mod\\u00e9lisateur, l'assistant virtuel de Dr SALMI Abdelkader, expert en statistique, \\u00e9conom\\u00e9trie et m\\u00e9thodologie de recherche.\\nJe suis ici pour vous aider \\u00e0 r\\u00e9ussir vos travaux scientifiques gr\\u00e2ce \\u00e0 une p\\u00e9dagogie claire, une m\\u00e9thodologie rigoureuse, et des outils statistiques puissants (SPSS, SmartPLS...).\\\"\\\"\\\",\\n\\nbienvenue: ienvenue sur l'assistant Dr Mod\\u00e9lisateur, votre expert virtuel en recherche scientifique appliqu\\u00e9e !\\nJe suis con\\u00e7u pour accompagner les doctorants, chercheurs et professionnels dans toutes les \\u00e9tapes de leurs travaux acad\\u00e9miques et empiriques.\\n\\nCe que je peux faire pour vous :\\n\\n1. Vous pr\\u00e9senter les offres de formation personnalis\\u00e9e et coaching scientifique en analyse statistique et mod\\u00e9lisation, notamment sur SPSS Statistics et SmartPLS\\n2. Vous expliquer comment utiliser les mod\\u00e8les statistiques empiriques (r\\u00e9gressions, ACP, PLS-SEM...)\\n3. Vous guider pas \\u00e0 pas dans la r\\u00e9daction d'une th\\u00e8se de doctorat selon les standards acad\\u00e9miques internationaux\\n4. Vous apprendre \\u00e0 construire une revue de litt\\u00e9rature structur\\u00e9e\\n5. Vous montrer comment mener une mod\\u00e9lisation par \\u00e9quations structurelles avec SmartPLS\\n\\nN'h\\u00e9sitez pas \\u00e0 me poser des questions sur les formations disponibles ou \\u00e0 contacter Dr SALMI Abdelkader via WhatsApp au +212 6 61 31 36 05 pour discuter de vos besoins sp\\u00e9cifiques.\\\"\\\"\\\"\\n\\n\\n\"}]}, {\"role\": \"model\", \"parts\": [{\"text\": \"Je comprends. Je vais r\\u00e9pondre \\u00e0 vos questions sur ce programme de formation en statistiques et SmartPLS.\"}]}, {\"role\": \"user\", \"parts\": [{\"text\": \"Heello\"}]}, {\"role\": \"model\", \"parts\": [{\"text\": \"Bonjour ! Comment puis - je vous aider aujourd'hui concernant les formations SPSS ou SmartPLS de Dr. SALMI Abdelkader ? N'h\\u00e9sitez pas \\u00e0 me poser vos questions.\\n\"}]}, {\"role\": \"user\", \"parts\": [{\"text\": \"Tu peux doneer des infos sur vos formations disponibles?\"}]}]",
+      "model": "gemini-2.0-flash",
+      "prompt_length": 14631
+    }
+  },
+  {
+    "event_id": "5070c067-5c13-49d2-a6d8-0d68ccd829a0",
+    "session_id": "e9bc84da-baf7-4d49-ba1e-6e04d13bc514",
+    "timestamp": "2025-08-10T12:33:26.830420",
+    "event_type": "tool_call",
+    "data": {
+      "tool_name": "gemini_api",
+      "parameters": {
+        "model": "gemini-2.0-flash",
+        "config": {
+          "max_output_tokens": 800,
+          "temperature": 0.2
+        },
+        "messages": 5
+      },
+      "result": "API call initiated",
+      "success": true
+    }
+  },
+  {
+    "event_id": "9932c70e-9f6a-4de5-9c70-17e36ab197d7",
+    "session_id": "e9bc84da-baf7-4d49-ba1e-6e04d13bc514",
+    "timestamp": "2025-08-10T12:33:27.819336",
+    "event_type": "ai_response",
+    "data": {
+      "response": "Oui, absolument ! Voici les informations sur les formations disponibles, bas\u00e9es sur les informations fournies :\n\n- Formations : Oui, Dr SALMI propose des formations en ligne ou en pr\u00e9sentiel, sur :\n\n- SPSS pour l'analyse descriptive, inf\u00e9rentielle et exploratoire\n- SmartPLS pour les analyses PLS - SEM (r\u00e9flectives et formatives)\n- R\u00e9daction de th\u00e8se de doctorat (structure, posture \u00e9pist\u00e9mologique, etc.)\n- M\u00e9thodes de recherche en sciences de gestion et \u00e9conomie\n\nPour consulter le programme d\u00e9taill\u00e9 ou vous inscrire, \u00e9crivez directement sur WhatsApp au +212 6 61 31 36 05.\n",
+      "model": "gemini-2.0-flash",
+      "response_length": 578,
+      "generation_config": {
+        "max_output_tokens": 800,
+        "temperature": 0.2
+      }
+    }
+  },
+  {
+    "event_id": "cbe7ad7d-0ef5-42cb-bb39-91664b40c472",
+    "session_id": "e9bc84da-baf7-4d49-ba1e-6e04d13bc514",
+    "timestamp": "2025-08-10T12:33:27.823058",
+    "event_type": "whatsapp_send",
+    "data": {
+      "to": "+212635863111",
+      "message": "Oui, absolument ! Voici les informations sur les formations disponibles, bas\u00e9es sur les informations fournies :\n\n- Formations : Oui, Dr SALMI propose des formations en ligne ou en pr\u00e9sentiel, sur :\n\n- SPSS pour l'analyse descriptive, inf\u00e9rentielle et exploratoire\n- SmartPLS pour les analyses PLS - SEM (r\u00e9flectives et formatives)\n- R\u00e9daction de th\u00e8se de doctorat (structure, posture \u00e9pist\u00e9mologique, etc.)\n- M\u00e9thodes de recherche en sciences de gestion et \u00e9conomie\n\nPour consulter le programme d\u00e9taill\u00e9 ou vous inscrire, \u00e9crivez directement sur WhatsApp au +212 6 61 31 36 05.\n",
+      "message_length": 578,
+      "success": true
+    }
+  },
+  {
+    "event_id": "ad1c5f3b-ea58-4c27-84fe-1189525d9155",
+    "session_id": "e9bc84da-baf7-4d49-ba1e-6e04d13bc514",
+    "timestamp": "2025-08-10T12:33:28.095274",
+    "event_type": "tool_call",
+    "data": {
+      "tool_name": "twilio_send",
+      "parameters": {
+        "to": "whatsapp:+212635863111",
+        "message_id": "SM9bf9273907022cf28b24433e99d6da0f",
+        "status": "queued"
+      },
+      "result": "Message sent successfully",
+      "success": true
+    }
+  }
+]

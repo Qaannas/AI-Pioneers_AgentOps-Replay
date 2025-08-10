@@ -333,6 +333,11 @@ This project was developed by:
 - **Anas Ouhannou** - Lead Developer & AI Integration Specialist
 - **Anas Belkhlifi** - Backend Developer & System Architecture
 
+## Video DEMO AND TECH
+
+DEMO : https://drive.google.com/file/d/1dNWITleQcSINxxDiQGY7iW-orgoztSat/view?usp=drive_link
+TECH : https://drive.google.com/file/d/1dDNClV9v6T7cymeNOu60hzlxiV8CtGhH/view?usp=drive_link
+
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
